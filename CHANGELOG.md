@@ -1,4 +1,35 @@
 # Changelog
 
-## 1.0 (2026-12-23)
-First Android version, with the Beats, Edit, Song and Sound screens.
+This is the list of what changed in each version of the app, newest first. Check it before you update, to see what is new or fixed.
+
+**How to read it**
+- **Added** is something new, **Changed** works differently than before, and **Fixed** was broken and now works.
+- In a version number like 1.1, the second number goes up for improvements to the same app. The first number goes up for a big change.
+- Every version installs over the older ones and keeps your beats and songs, as long as you don't uninstall first.
+
+## 1.1 (2026-12-23): sideways
+
+The app can now be used with the phone held sideways.
+
+**Added**
+- A sideways layout for all four screens. The 16 beats and 8 fills fit on one screen, and Song and Sound use two columns.
+- Editing right on the grid when sideways. Tap a step to turn it on or off, slide along a row to draw several, or move up and down to scroll.
+
+**Changed**
+- The app turns with the phone, following its auto-rotate setting. The beat keeps playing while it turns.
+
+**Fixed**
+- The name on the playing pad was too big for the pad.
+- The Done button was almost unreadable when editing the drums of one song part.
+
+## 1.0 (2026-12-23): first version
+
+The Goth Lab from the PC, rebuilt for the phone around the drum machine.
+
+**Added**
+- **Beats:** the learned and classic goth beats, with fills, intros, stops, endings and finger drumming.
+- **Edit:** a pattern editor with accents, ghosts, flams, rolls, New beat and Vary.
+- **Song:** a song builder with templates and "Make me a song". Guitar, bass, synth and voice are options here.
+- **Sound:** 17 sample kits, effects, WAV and MIDI export, and backups that also open in Goth Lab on the PC.
+
+This version only works upright.
