@@ -7,6 +7,19 @@ This is the list of what changed in each version of the app, newest first. Check
 - In a version number like 1.1, the second number goes up for improvements to the same app. The first number goes up for a big change.
 - Every version installs over the older ones and keeps your beats and songs, as long as you don't uninstall first.
 
+## 1.2 (2026-12-23): sound fix
+
+On a real phone, the sound could clip, slow down and then stop. This version is about fixing that.
+
+**Fixed**
+- Finished guitar, bass, synth and voice notes were never cleared away, so a song got heavier the longer it played. Now each note is cleared as soon as it ends.
+- Drums and band together could go over the maximum volume and clip. They now share one limiter.
+- After a hiccup, the beat carries on from there. Before, it fired all the missed hits at once.
+
+**Changed**
+- The live sound needs much less from the phone. Drums and band share one reverb, which is a little shorter than before. WAV export keeps the full drum reverb.
+- "Smoother sound" is now called "Lighter sound". It also turns the reverb off, and it switches on by itself if the phone can't keep up.
+
 ## 1.1 (2026-12-23): sideways
 
 The app can now be used with the phone held sideways.

@@ -2,7 +2,7 @@
 
 A goth drum machine for the phone: ready-made beats, a pattern editor and a song builder. It is the phone version of the Goth Lab PC app and uses the same beats, drum kits and song generator. It works offline and has no internet permission.
 
-[The story](#the-story) · [Download](#download-and-install) · [Screens](#screens) · [Known limits](#known-limits-in-11) · [Changelog](CHANGELOG.md)
+[The story](#the-story) · [Download](#download-and-install) · [Screens](#screens) · [Known limits](#known-limits-in-12) · [Changelog](CHANGELOG.md)
 
 ![Goth Lab screens](docs/screens-1.0.png)
 
@@ -29,7 +29,7 @@ There was also a detour through recording software. The exports moved from LMMS 
 
 ## Download and install
 
-**[Goth-Lab-1.1.apk](Goth-Lab-1.1.apk)** is the latest version (5.9 MB, Android 7 or newer). It works upright and sideways.
+**[Goth-Lab-1.2.apk](Goth-Lab-1.2.apk)** is the latest version (5.9 MB, Android 7 or newer). It works upright and sideways.
 
 1. Download the APK on your phone and open it.
 2. Allow installs from the app you opened it with, if Android asks.
@@ -37,11 +37,12 @@ There was also a detour through recording software. The exports moved from LMMS 
 
 To update, install the new APK over the old one. Uninstalling first deletes your beats and songs, so save a backup before you do that.
 
-The first version, [Goth-Lab-1.0.apk](Goth-Lab-1.0.apk), is still here too. Android won't install it over 1.1.
+The older versions, [1.1](Goth-Lab-1.1.apk) and [1.0](Goth-Lab-1.0.apk), are still here too, but their sound can break up on a phone. Android won't install them over a newer one.
 
 <details>
 <summary>SHA-256 checksums</summary>
 
+- 1.2: `ac38fcdf7b0bf00687c182e81a7b063c544a811cbeb06ae2f24c0899d6536215`
 - 1.1: `c71ba55b88ee09bc594b2137bfec3d362040282c0e9a39ed44491303ab28e8a9`
 - 1.0: `7d3561bf6e9fe707e9c43e89bb85062ef75deeb0e208836501a8d0cce8fac0f2`
 </details>
@@ -80,11 +81,11 @@ Turn the phone sideways for a wider layout. The app follows the phone's auto-rot
 - 17 sample kits, plus synth kits. Each genre keeps its own kit, volume and effects.
 - **Export:** WAV (drums only) or MIDI (drums, plus the band for songs). Files go to `Download/Goth Lab`. On Android 9 and older, the phone asks where to save.
 - **Backups:** Goth Lab on the PC and on the phone can open each other's backups. Opening one replaces what is on the phone.
-- **Smoother sound:** turn it on if you hear crackling. Finger drumming reacts a bit slower.
+- **Lighter sound:** for crackling or slowing down. It turns the reverb off, and finger drumming reacts a bit slower. The app turns it on by itself if the phone can't keep up.
 
-## Known limits in 1.1
+## Known limits in 1.2
 - WAV export doesn't include the band.
 - No melody keyboard, guitar tabs, or SoundCraft and LMMS exports. Those are in the PC app.
-- Tested in a phone-sized browser, not yet on a real phone.
+- The sound fix in 1.2 was measured on a computer and still needs confirming on a real phone.
 
 See the [changelog](CHANGELOG.md) for what changed in each version.
