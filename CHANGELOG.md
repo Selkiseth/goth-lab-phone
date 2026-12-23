@@ -7,6 +7,19 @@ This is the list of what changed in each version of the app, newest first. Check
 - In a version number like 1.1, the second number goes up for improvements to the same app. The first number goes up for a big change.
 - Every version installs over the older ones and keeps your beats and songs, as long as you don't uninstall first.
 
+## 1.3 (2026-12-23): complete drum kits
+
+**Added**
+- A Sample menu for each drum. On the Edit screen, pick a drum and tap Sound, then choose any snare, tom, cowbell or other sample from any kit.
+
+**Changed**
+- Every genre now starts on real drum samples. Before, they started on synth drums and you had to pick a sample kit yourself. The synth kits are still in the Kit menu, and a kit you already picked stays.
+- Quiet drums in the sample kits, such as snares, toms and hats, are louder, so they don't get lost on a phone speaker.
+
+**Fixed**
+- The nine kits cut from songs had no cowbell, rimshot or crash sample, and some had no proper toms, snare, clap or open hat. The gaps are now filled with samples from the matching drum machines.
+- The acoustic kit played a tambourine where the cowbell should be. The tambourine is still in the Sample menu.
+
 ## 1.2 (2026-12-23): sound fix
 
 On a real phone, the sound could clip, slow down and then stop. This version is about fixing that.
